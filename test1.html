@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>catalog</title>
+</head>
+<style>
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    background:#ddd;
+    color:black
+}
+header{
+    background: #fff;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+header.logo{
+    font-size: 20px;
+    font-weight: bold;
+    color: cadetblue;
+}
+header nav a{
+    margin-left: 20px;
+    text-decoration: none;
+    color:brown;
+}
+header nav a :hover{
+    color: antiquewhite;
+}
+.hero{
+    background: url("https://picsum.photos/id/1/200/300")center/cover no-repeat;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero input{
+    width: 400px;
+    padding: 12px;
+    border: none;
+    outline: none;
+    border-radius: 5px 0 0 5px;
+}
+.hero button{
+    padding: 12px 20px;
+    border: none;
+    background: #ddd;
+    color: #fff;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+}
+.container{
+    width: 90%;
+    margin: 30px auto;
+}
+.container h2{
+    margin-bottom: 20px;
+    color: #222;
+}
+.video-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 20px;
+}
+.video-card{
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: none;
+    transition: 0.3s;
+}
+.video-card:hover{
+    transform: translateY(-5px);
+}
+.video-card img{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+.video-info{
+padding: 10px;
+font-size: 14px;
+color: #666;
+}
+.video-info span{
+    display: block;
+}
+
+
+</style>
+<body>
+    <header>
+        <div class="logo">Catalog</div>
+        <nav>
+            <a href="#">photos</a>
+            <a href="#">video</a>
+            <a href="#">about</a>
+            <a href="#">contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <form>
+            <input type="text" placeholder="search">
+            <button>🔎</button>
+        </form>
+    </section>
+
+    <section class="container"></section>
+    <h2>latest video</h2>
+    <div class="video-grid">
+    <div class="video-card">
+<img src=https://picsum.photos/id/10/200/300 alt="">
+<div class="video-info">
+    <span>24 oct 2020</span>
+    <span>10,460 views</span>
+</div>
+    </div>
+
+
+<div class="video-card">
+<img src=https://picsum.photos/id/15/200/300 alt="">
+<div class="video-info">
+    <span>21 oct 2020</span>
+    <span>14,532 views</span>
+</div>
+    </div>
+
+<div class="video-card">
+<img src="https://picsum.photos/id/17/200/300" alt="">
+<div class="video-info">
+    <span>18 oct 2020</span>
+    <span>11,000 views</span>
+</div>
+    </div>
+
+
+<div class="video-card">
+<img src="https://picsum.photos/id/29/200/300" alt="">
+<div class="video-info">
+    <span>12 oct 2020</span>
+    <span>10,000 views</span>
+</div>
+    </div>
+
+<div class="video-card">
+<img src="https://picsum.photos/id/24/200/300" alt="">
+<div class="video-info">
+    <span>32 oct 2020</span>
+    <span>31,000 views</span>
+</div>
+    </div>
+
+<div class="video-card">
+<img src="https://picsum.photos/id/25/200/300" alt="">
+<div class="video-info">
+    <span>22 oct 2020</span>
+    <span>43,000 views</span>
+</div>
+    </div>
+
+    <div class="video-card">
+<img src="https://picsum.photos/id/26/200/300" alt="">
+<div class="video-info">
+    <span>8 oct 2020</span>
+    <span>26,000 views</span>
+</div>
+    </div>
+
+    <div class="video-card">
+<img src="https://picsum.photos/id/27/200/300" alt="">
+<div class="video-info">
+    <span>13 oct 2020</span>
+    <span>52,000 views</span>
+</div>
+    </div>
+
+    <div class="video-card">
+<img src="https://picsum.photos/id/28/200/300" alt="">
+<div class="video-info">
+    <span>18oct 2020</span>
+    <span>48,000 views</span>
+</div>
+    </div>
+
+    <div class="video-card">
+<img src="https://picsum.photos/id/29/200/300" alt="">
+<div class="video-info">
+    <span>6 oct 2020</span>
+    <span>33,000 views</span>
+</div>
+    </div>
+
+    <div class="video-card">
+<img src="https://picsum.photos/id/37/200/300" alt="">
+<div class="video-info">
+    <span>8oct 2020</span>
+    <span>11,000 views</span>
+</div>
+    </div>
+
+    <div class="video-card">
+<img src="https://picsum.photos/id/49/200/300" alt="">
+<div class="video-info">
+    <span>8oct 2020</span>
+    <span>15,000 views</span>
+</div>
+    </div>
+    <h2>About catalog</h2>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Reprehenderit sunt deleniti sapiente obcaecati doloremque dolore culpa corrupti aliquam adipisci laudantium voluptatibus, itaque reiciendis nulla iure omnis quod ratione quo consequatur, voluptas numquam quas eligendi? Dolorem ipsa soluta officia amet recusandae consequatur maxime voluptatem reprehenderit voluptatibus dolor animi laboriosam tenetur impedit minima atque aut hic at, saepe explicabo officiis quaerat? </p>
+    <footer>
+        <div>
+            <h2>our links</h2>
+            <a href="#">advertise</a><br>
+            <a href="#">support</a><br>
+            <a href="#">our company</a><br>
+            <a href="#">contact</a>
+        </div>
+    </footer>
+</body>
+</html>
